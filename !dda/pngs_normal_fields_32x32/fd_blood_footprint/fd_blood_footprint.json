@@ -1,0 +1,34 @@
+[
+	{
+	  "id": "fd_blood_footprint_e",
+	  "fg": [
+		"fd_blood_footprint_e"
+	  ],
+	  "bg": [],
+	  "rotates": false
+	},
+	{
+	  "id": "fd_blood_footprint_n",
+	  "fg": [
+		"fd_blood_footprint_n"
+	  ],
+	  "bg": [],
+	  "rotates": false
+	},
+	{
+	  "id": "fd_blood_footprint_s",
+	  "fg": [
+		"fd_blood_footprint_s"
+	  ],
+	  "bg": [],
+	  "rotates": false
+	},
+	{
+	  "id": "fd_blood_footprint_w",
+	  "fg": [
+		"fd_blood_footprint_w"
+	  ],
+	  "bg": [],
+	  "rotates": false
+	}
+]
