@@ -1,0 +1,10 @@
+{
+  "id": "t_ind_mixer",
+  "fg": [
+    "t_ind_mixer"
+  ],
+  "bg": [
+    "t_concrete_floor"
+  ],
+  "rotates": false
+}
